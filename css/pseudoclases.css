@@ -39,11 +39,20 @@
         }
 
         /* :not(selector) → selecciona todo lo que no coincide con selector */
-        li:not(:first-child):not(:last-child):not(:nth-child(2)) {
+        li:not(:first-child):not(:last-child) {
             background-color: lightgray;
         }
+
+        #caja p:not(:first-child):not(:nth-child(5)){
+            background-color: gold;
+        }
+
+
         div:nth-child(2) h2{
             color: red;
         }
 
-        
+        a:link{
+            color: maroon;
+            text-decoration: unset;
+        }
