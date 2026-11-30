@@ -58,7 +58,7 @@ p[name^="pm"]{
 }
 
 p[name$="al"]{
-    color: darkslategrey;
+    color: rgb(47, 75, 75);
 }
 
 p[name*="fin"]{

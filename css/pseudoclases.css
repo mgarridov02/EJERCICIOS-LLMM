@@ -32,7 +32,7 @@
         }
 
         /* :only-child → único hijo */
-        p:only-child {
+        h2:only-child {
             color: hsl(0, 0%, 100%);
             background-color: purple;
             padding: 5px;
@@ -55,4 +55,9 @@
         a:link{
             color: maroon;
             text-decoration: unset;
+        }
+
+        a:visited{
+            color: violet;
+            text-decoration: underline;
         }
