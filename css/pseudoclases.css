@@ -2,7 +2,7 @@
         div {
             margin: 10px;
             padding: 10px;
-            border: 2px solid black;
+            border: 6px solid black;
         }
 
         ul {
@@ -33,12 +33,17 @@
 
         /* :only-child → único hijo */
         p:only-child {
-            color: white;
+            color: hsl(0, 0%, 100%);
             background-color: purple;
             padding: 5px;
         }
 
         /* :not(selector) → selecciona todo lo que no coincide con selector */
-        li:not(:first-child):not(:last-child) {
+        li:not(:first-child):not(:last-child):not(:nth-child(2)) {
             background-color: lightgray;
         }
+        div:nth-child(2) h2{
+            color: red;
+        }
+
+        
