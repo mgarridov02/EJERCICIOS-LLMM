@@ -54,10 +54,16 @@
 
         a:link{
             color: maroon;
-            text-decoration: unset;
+            text-decoration: none;
         }
 
         a:visited{
             color: violet;
             text-decoration: underline;
+        }
+
+        a:hover{
+            background-color: greenyellow;
+            text-decoration: underline;
+            font-size: 30px;
         }

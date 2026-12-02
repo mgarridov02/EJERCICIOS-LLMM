@@ -1,11 +1,17 @@
 header {
     font-size: 30px;
 }
+p{
+    font-style: italic;
+    font: bold 20px 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
 h2,h3{
     color: red;
 }
 #noticias h2{
     color: blue;
+    text-align:center;
 }
 
 
