@@ -68,17 +68,6 @@ h2,h3{
     overflow:auto;
     background-color: white;
 }
-body{
-    background-image: url("../imagenes/porche.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: repeat-x;
-    background-attachment: fixed;
-    min-height: 100vh;
-
-    margin:0;
-
-}
 .sombras{
     width: 300px;
     height: 150px;
