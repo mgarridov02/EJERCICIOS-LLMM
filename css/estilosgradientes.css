@@ -1,0 +1,8 @@
+.gradiente{
+    width: 300px;
+    height: 200px;
+    background:radial-gradient(circle, #ff0000, rgb(242, 255, 0))
+}
+img{
+    filter: drop-shadow(10px 10px 5px rgb(55, 54, 54))
+}
