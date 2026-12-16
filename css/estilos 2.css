@@ -14,7 +14,6 @@ h1,h2{
 header{
     text-align: center;
     color: #ffffff;
-
 }
 
 main p{
@@ -68,7 +67,7 @@ nav a:active{
 }
 
 tbody tr:nth-child(odd){
-    background-color: aquamarine;
+    background-color: rgb(197, 227, 217);
 }
 
 ol li:first-child{
@@ -125,11 +124,16 @@ header, nav, main, aside, footer{
 .noticia{
     padding: 10px;
     margin: 10px 0;
+    border-width: 0 0 0 6px;
+    border-style: solid;
+    border-color: blue;
+    box-shadow: #999999 3px 3px 6px;
 }
 
 #tabla{
     width: 70%;
     margin: 10px auto;
+    border-collapse: collapse;
 }
 
 th, td{
@@ -144,9 +148,6 @@ main, aside{
     background-color: #ffffff;
 }
 
-header, nav, footer{
-    background-color: blue;
-}
 
 header h1{
     color: white;
@@ -162,5 +163,39 @@ aside{
     background-repeat: no-repeat;
     height: 500px;
     background-position: center;
+    box-shadow: grey -3px -3px 6px inset;
 
+}
+
+#tabla, th,td{
+    border: 1px solid #999999 ;
+}
+
+details{
+    border: 2px dashed blue;
+    border-radius: 8px;
+    background-image: radial-gradient(ellipse, #ffffff, #dce6f2);
+}
+
+main, aside, .noticia{
+    border-radius: 10px;
+}
+
+iframe{
+    border: 4px double grey;
+}
+
+header img{
+    border-radius: 50%;
+}
+
+header{
+    background-image: linear-gradient(to right, #1a3c6e, #3a7bd5);
+} 
+footer{
+    background-image: linear-gradient(to right, #1a3c6e, #3a7bd5);
+}
+
+nav{
+    background-image: linear-gradient(to right, #1a3c6e, #3a7bd5);
 }
