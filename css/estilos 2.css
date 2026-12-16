@@ -158,8 +158,9 @@ thead{
 }
 
 aside{
-    background-image:url("../imagenes/logoaugustobriga1.png");
+    background-image:url("../imagenes/logoaugustobriga3.jpg");
     background-repeat: no-repeat;
-    background-size: cover;
+    height: 500px;
     background-position: center;
+
 }
