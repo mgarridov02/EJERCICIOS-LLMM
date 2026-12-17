@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!--
+  TAREA UT2 · CSS · Damos estilo a la web de la Biblioteca Municipal
+  Este fichero NO se modifica: todo el trabajo se hace en css/estilos.css
+-->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Biblioteca Pública Municipal de Navalmoral de la Mata: actividades, horario y novedades">
+  <title>Biblioteca Pública Municipal · Navalmoral de la Mata</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <img src="imagenes/logo_biblioteca.png" alt="Logotipo de la biblioteca" width="120" height="120">
+    <h1>Biblioteca Pública Municipal</h1>
+    <p>Navalmoral de la Mata · Leer, aprender y compartir</p>
+  </header>
+
+  <nav>
+    <a href="#actividades">Actividades</a>
+    <a href="#horario">Horario</a>
+    <a href="#novedades">Novedades</a>
+    <a href="https://www.navalmoral.es" target="_blank" title="Web del Ayuntamiento (se abre en otra pestaña)">Ayuntamiento</a>
+  </nav>
+
+  <main>
+    <!-- ========== BIENVENIDA ========== -->
+    <section id="bienvenida">
+      <h2>Bienvenidos a tu biblioteca</h2>
+      <p>La biblioteca es un espacio <strong>abierto a todos los vecinos y vecinas</strong> de Navalmoral y su comarca. Aquí puedes llevarte libros, revistas y películas en préstamo, estudiar en la sala de lectura o conectarte a Internet de forma gratuita.</p>
+      <p>Este mes celebramos el <mark>Mes de la Lectura en Familia</mark>, con actividades para todas las edades. ¡Te esperamos!</p>
+    </section>
+
+    <!-- ========== ACTIVIDADES ========== -->
+    <section id="actividades">
+      <h2>Actividades de diciembre</h2>
+
+      <article class="actividad destacada">
+        <h3>Cuentacuentos de Navidad</h3>
+        <p>Historias de invierno contadas con títeres para los más pequeños de la casa.</p>
+        <p class="fecha">Sábado 20 de diciembre, 11:30 h</p>
+        <p>Sala infantil · Entrada libre hasta completar aforo.</p>
+      </article>
+
+      <article class="actividad">
+        <h3>Club de lectura juvenil</h3>
+        <p>Este mes comentamos una novela de aventuras elegida por los propios participantes.</p>
+        <p class="fecha">Martes 16 de diciembre, 18:00 h</p>
+        <p>Sala de reuniones · Para jóvenes de 12 a 17 años.</p>
+      </article>
+
+      <article class="actividad">
+        <h3>Taller de alfabetización digital</h3>
+        <p>Aprende a usar el correo electrónico y a hacer trámites con el teléfono móvil.</p>
+        <p class="fecha">Jueves 18 de diciembre, 10:00 h</p>
+        <p>Aula de informática · Inscripción previa en el mostrador.</p>
+      </article>
+
+      <figure>
+        <img src="imagenes/estanteria.png" alt="Ilustración de una estantería llena de libros" width="600" height="300">
+        <figcaption>Más de 25 000 ejemplares disponibles para préstamo.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ========== HORARIO ========== -->
+    <section id="seccion-horario">
+      <h2>Horario de apertura</h2>
+      <table id="horario">
+        <caption>Horario de invierno (octubre a mayo)</caption>
+        <colgroup>
+          <col id="dia">
+          <col id="manana">
+          <col id="tarde">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>Día</th>
+            <th>Mañana</th>
+            <th>Tarde</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Lunes</td><td>Cerrado</td><td>16:00 - 20:30</td></tr>
+          <tr><td>Martes</td><td>9:30 - 13:30</td><td>16:00 - 20:30</td></tr>
+          <tr><td>Miércoles</td><td>9:30 - 13:30</td><td>16:00 - 20:30</td></tr>
+          <tr><td>Jueves</td><td>9:30 - 13:30</td><td>16:00 - 20:30</td></tr>
+          <tr><td>Viernes</td><td>9:30 - 13:30</td><td>16:00 - 20:00</td></tr>
+          <tr><td>Sábado</td><td>10:00 - 13:30</td><td>Cerrado</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="3">Domingos y festivos: cerrado</td></tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- ========== UBICACIÓN ========== -->
+    <section id="ubicacion">
+      <h2>¿Dónde estamos?</h2>
+      <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-5.5600%2C39.8840%2C-5.5250%2C39.9010&amp;layer=mapnik" width="600" height="300" title="Mapa de Navalmoral de la Mata"></iframe>
+    </section>
+  </main>
+
+  <!-- ========== LATERAL ========== -->
+  <aside>
+    <h2>Novedades</h2>
+    <ul id="novedades">
+      <li>Novela histórica: «El último tren a Plasencia»</li>
+      <li>Cómic: «Robots en el instituto»</li>
+      <li>Divulgación: «Aprende a programar jugando»</li>
+      <li>Cocina: «Recetas de la comarca del Campo Arañuelo»</li>
+      <li>Poesía: «Versos de la dehesa»</li>
+      <li>Viajes: «Rutas a pie por el Valle del Tiétar»</li>
+      <li>Infantil: «La cigüeña que no quería volar»</li>
+    </ul>
+    <details>
+      <summary>¿Cómo me hago el carné de lector?</summary>
+      <p>Solo tienes que traer tu DNI y una fotografía. Los menores de 14 años necesitan la autorización de su padre, madre o tutor legal. El carné es gratuito.</p>
+    </details>
+    <p><a href="documentos/normas_de_uso.pdf">Normas de uso de la biblioteca (PDF)</a></p>
+  </aside>
+
+  <footer>
+    <p>Biblioteca Pública Municipal · Ayuntamiento de Navalmoral de la Mata</p>
+    <p>Contacto: <a href="mailto:biblioteca@ejemplo.es">biblioteca@ejemplo.es</a></p>
+  </footer>
+
+</body>
+</html>

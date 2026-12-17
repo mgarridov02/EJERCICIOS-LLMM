@@ -1,0 +1,72 @@
+/* =========================================================
+   TAREA UT2 · CSS · Biblioteca Pública Municipal
+   Alumno/a: MAURO GARRIDO VICTOR
+   Completa los bloques TODO siguiendo el modelo y las
+   indicaciones del documento de la tarea.
+   Colores de la página:
+     granate  #7a1f2b   (cabecera, menú, títulos)
+     ocre     #d9a441   (detalles y degradados)
+     verde    #2e6b4f   (actividades)
+     crema    #faf6ef   (fondo de la página)
+     texto    #2e2e2e
+   ========================================================= */
+
+/* ---------- MODELO · Página y pie (YA RESUELTO: úsalo como ejemplo) ---------- */
+body {
+  font-family: Verdana, Geneva, sans-serif;
+  color: #2e2e2e;
+  background-color: #faf6ef;
+}
+
+footer {
+  text-align: center;
+  font-size: 13px;
+  color: #ffffff;
+  background-color: #7a1f2b;
+  padding: 10px;
+  border-radius: 0 0 10px 10px;
+}
+
+footer a {
+  color: #d9a441;
+}
+
+h1, h2{
+   color:#7a1f2b;
+}
+/* =========================================================
+
+
+   TODO 1 · Selectores por elemento, id y class (apuntes 14.1 y 14.2)
+   h1 y h2 a la vez · centrado del header · line-height de los <p>
+   de los artículos · h3 + p · h3 ~ p · clase fecha · caption de la tabla
+   ========================================================= */
+
+/* =========================================================
+   TODO 2 · Selectores por atributos y pseudoclases (apuntes 14.3 y 14.4)
+   Enlaces https y .pdf · enlaces del menú (link, visited, hover, active)
+   · rayas de la lista de novedades · :not() en las actividades
+   ========================================================= */
+
+/* =========================================================
+   TODO 3 · Propiedades de texto y color (apuntes 15.1 y 15.2)
+   font del h1 · rgb() en el header · menú · texto justificado
+   · figure y figcaption · columnas de la tabla con rgba()
+   ========================================================= */
+
+/* =========================================================
+   TODO 4 · Modelo de caja (apuntes 16)
+   Ancho del body · cajas principales · actividades · tabla
+   · celdas · lista de novedades con overflow
+   ========================================================= */
+
+/* =========================================================
+   TODO 5 · Fondo y bordes (apuntes 17 y 18)
+   Fondos de header, nav, section y aside · título del header
+   · imagen de fondo del body · bordes de actividades, tabla y details
+   ========================================================= */
+
+/* =========================================================
+   TODO 6 · Sombras, gradientes y filtros (apuntes 19, 20 y 21)
+   box-shadow · text-shadow · degradados lineal y radial · filtros
+   ========================================================= */
