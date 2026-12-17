@@ -30,10 +30,6 @@ footer {
 footer a {
   color: #d9a441;
 }
-
-h1, h2{
-   color:#7a1f2b;
-}
 /* =========================================================
 
 
@@ -41,19 +37,100 @@ h1, h2{
    h1 y h2 a la vez · centrado del header · line-height de los <p>
    de los artículos · h3 + p · h3 ~ p · clase fecha · caption de la tabla
    ========================================================= */
+h1, h2{
+   color:#7a1f2b;
+}
+header{
+   text-align: center;
+   color: rgb(255, 255, 255);
+}
+article p{
+   line-height: 1.6;
+   text-align: justify;
+}
+h3 + p{
+   font-style: italic;
+}
+h3 ~ p{
+   color: #555555;
+}
+
+.fecha{
+   font-weight: bold;
+}
+
+caption{
+   font-weight: bold;
+   color: #7a1f2b;
+
+}
 
 /* =========================================================
    TODO 2 · Selectores por atributos y pseudoclases (apuntes 14.3 y 14.4)
    Enlaces https y .pdf · enlaces del menú (link, visited, hover, active)
    · rayas de la lista de novedades · :not() en las actividades
    ========================================================= */
+a[href^="https"]{
+   font-weight: bold;
+}
+
+a[href$=".pdf"]{
+   color: #c0392b;
+}
+
+nav a:link{
+   color: white;
+   text-decoration: none;
+}
+
+nav a:visited{
+   color: white;
+   text-decoration:none;
+}
+
+nav a:hover{
+   color:rgb(204, 119, 34);
+   text-decoration: underline;
+}
+
+nav a:active{
+   color: green;
+}
+
+#novedades li:nth-child(even){
+   background-color: #f3e9d7;
+}
+
+.actividad:not(.destacada) h3{
+   color: green;
+}
 
 /* =========================================================
    TODO 3 · Propiedades de texto y color (apuntes 15.1 y 15.2)
    font del h1 · rgb() en el header · menú · texto justificado
    · figure y figcaption · columnas de la tabla con rgba()
    ========================================================= */
+h1{
+   font: bold 34px Georgia, serif;
+   letter-spacing: 3px;
+}
 
+nav{
+   text-align: center;
+   word-spacing: 25px;
+}
+figure{
+   text-align: center;
+}
+
+figcaption{
+   font-style: italic;
+   font-size: 13px;
+}
+
+#manana{
+   
+}
 /* =========================================================
    TODO 4 · Modelo de caja (apuntes 16)
    Ancho del body · cajas principales · actividades · tabla
