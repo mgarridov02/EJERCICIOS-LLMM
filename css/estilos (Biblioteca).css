@@ -16,8 +16,6 @@ body {
   font-family: Verdana, Geneva, sans-serif;
   color: #2e2e2e;
   background-color: #faf6ef;
-  width: 960px;
-  margin:auto;
 }
 
 footer {
@@ -45,6 +43,7 @@ h1, h2{
 header{
    text-align: center;
    color: rgb(255, 255, 255);
+   background-image: linear-gradient(to right, #7a1f2b, #b5483b);
 }
 article p{
    line-height: 1.6;
@@ -91,7 +90,7 @@ nav a:visited{
 }
 
 nav a:hover{
-   color:rgb(204, 119, 34);
+   color:#d9a441;
    text-decoration: underline;
 }
 
@@ -115,11 +114,13 @@ nav a:active{
 h1{
    font: bold 34px Georgia, serif;
    letter-spacing: 3px;
+   text-shadow: 2px 2px 3px #000000;
 }
 
 nav{
    text-align: center;
    word-spacing: 25px;
+   background-color: #7a1f2b;
 }
 figure{
    text-align: center;
@@ -142,6 +143,13 @@ figcaption{
    Ancho del body · cajas principales · actividades · tabla
    · celdas · lista de novedades con overflow
    ========================================================= */
+/* El ../ sube un nivel de carpeta (del CSS) para buscar el recurso en la carpeta raíz o hermana */
+body{
+   width: 960px;
+   text-align: 0 auto;
+   background-image: url(../imagenes/fondo.png);
+   background-repeat: repeat;
+}
 header, nav, section,aside{
    padding: 15px;
    margin-bottom: 15px;
@@ -149,17 +157,64 @@ header, nav, section,aside{
 .actividad{
    padding: 10px 15px;
    margin: 12px 0;
+   border-width: 0 0 0 6px;
+   border-style: solid ;
+   border-color: green;
+   box-shadow: #aaaaaa 4px 4px 8px;
 }
 
+#horario{
+   width: 80%;
+   text-align: center;
+   margin: 10px auto;
+   
+}
 th, td{
    padding:6px 12px ;
 }
+
+#novedades{
+   height: 90px;
+   overflow: auto;
+}
+
 /* =========================================================
    TODO 5 · Fondo y bordes (apuntes 17 y 18)
    Fondos de header, nav, section y aside · título del header
    · imagen de fondo del body · bordes de actividades, tabla y details
    ========================================================= */
+header h1{
+   color: #ffffff;
+}
 
+section, aside{
+   background-color: white;
+   border-radius: 10px;
+}
+
+.destacada{
+   border-color: #7a1f2b;
+}
+
+table, th, td{
+   border: 1px solid #b9a88a;
+   border-collapse: collapse;
+}
+
+details{
+   border:2px dashed #d9a441;
+   border-radius: 20px 0 20px 0;
+   padding: 10px;
+   background-image: radial-gradient(circle at top left, #ffffff, #f3e2bf);
+}
+
+header img{
+   filter: drop-shadow(3px 3px 4px #000000);
+}
+
+figure img:hover{
+   filter: sepia(0.6) contrast(1.2);
+}
 /* =========================================================
    TODO 6 · Sombras, gradientes y filtros (apuntes 19, 20 y 21)
    box-shadow · text-shadow · degradados lineal y radial · filtros
