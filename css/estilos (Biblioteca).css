@@ -146,7 +146,7 @@ figcaption{
 /* El ../ sube un nivel de carpeta (del CSS) para buscar el recurso en la carpeta raíz o hermana */
 body{
    width: 960px;
-   text-align: 0 auto;
+   margin: 0 auto;
    background-image: url(../imagenes/fondo.png);
    background-repeat: repeat;
 }
