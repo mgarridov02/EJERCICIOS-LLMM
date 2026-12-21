@@ -95,7 +95,7 @@ nav a:hover{
 }
 
 nav a:active{
-   color: green;
+   color:  #2e6b4f;
 }
 
 #novedades li:nth-child(even){
@@ -103,7 +103,7 @@ nav a:active{
 }
 
 .actividad:not(.destacada) h3{
-   color: green;
+   color:  #2e6b4f;
 }
 
 /* =========================================================
